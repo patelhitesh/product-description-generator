@@ -1,0 +1,62 @@
+# Python cache and artifacts
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pdb
+*.pyo
+*.pyd
+*.pycache
+*.so
+
+# Virtual environments
+env/
+venv/
+.venv/
+
+# Distribution / packaging
+dist/
+build/
+*.egg-info/
+.eggs/
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Local environment files (never commit secrets)
+.env
+docker.env
+
+# OS specific files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+*.coverage
+
+# Docker related
+docker-compose.override.yml
+*.pid
+*/.dockerignore
+docker-compose.dev.yml
+
+# Byte compiled files inside nested directories
+**/__pycache__/
+**/*.pyc
+
+# Uvicorn reload cache
+.reload/
+
+# pytest
+.cache/
+.pytest_cache/
+
+# MyPy and type checking tools
+.mypy_cache/
+.dmypy.json
+.pyre/
